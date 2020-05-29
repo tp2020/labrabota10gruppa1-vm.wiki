@@ -1,0 +1,1 @@
+To get always right data of weather you should always be connected to the internet.
