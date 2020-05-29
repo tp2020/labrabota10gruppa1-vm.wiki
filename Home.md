@@ -1,7 +1,7 @@
 # Short description
 This app helps to book tickets for international buss routes.
 Show all needed info about different routes.
-Is integrated with Map. So everything will be displayed right therer.
+Is integrated with Map. So everything will be displayed right there.
 Also provides info about weather conditions for specified city.
 
 
