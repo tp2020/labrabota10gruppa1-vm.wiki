@@ -1,0 +1,14 @@
+# Short description
+This app helps to book tickets for international buss routes.
+Show all needed info about different routes.
+Is integrated with Map. So everything will be displayed right therer.
+Also provides info about weather conditions for specified city.
+
+
+## [Additional specification](https://github.com/VMTeamBSU/Lab5TPNo-money/wiki/Additional-specification)
+## [DataBase scheme](https://github.com/VMTeamBSU/Lab5TPNo-money/wiki/DataBase-scheme)
+## [File diagram](https://github.com/VMTeamBSU/Lab5TPNo-money/wiki/File-diagram)
+## [Functional requirements](https://github.com/VMTeamBSU/Lab5TPNo-money/wiki/Functional-requirements)
+## [Presentation](https://github.com/VMTeamBSU/Lab5TPNo-money/wiki/Presentation)
+
+
