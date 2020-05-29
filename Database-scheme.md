@@ -1,1 +1,1 @@
-![Database](https://github.com/tp2020/labrabota10gruppa1-vm/blob/master/database.jpg)
+![Database](https://github.com/tp2020/labrabota10gruppa1-vm/blob/master/database.PNG)
