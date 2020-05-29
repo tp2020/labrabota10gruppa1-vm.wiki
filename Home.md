@@ -7,7 +7,7 @@ Also provides info about weather conditions for specified city.
 
 ## [Additional specification](https://github.com/tp2020/labrabota10gruppa1-vm/wiki/Additional-specification)
 ## [DataBase scheme](https://github.com/tp2020/labrabota10gruppa1-vm/wiki/Database-scheme)
-## [File diagram](https://github.com/VMTeamBSU/Lab5TPNo-money/wiki/File-diagram)
+## [Class diagram](https://github.com/tp2020/labrabota10gruppa1-vm/wiki/Class-diagram)
 ## [Functional requirements](https://github.com/VMTeamBSU/Lab5TPNo-money/wiki/Functional-requirements)
 ## [Presentation](https://github.com/VMTeamBSU/Lab5TPNo-money/wiki/Presentation)
 
