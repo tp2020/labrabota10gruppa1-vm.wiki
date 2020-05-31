@@ -2,7 +2,7 @@ Give the following information:
 - for each rout - dispaly all stations of departure. Also provide info about prise, duration, free seats.
 - for each City - display current weather information
 
-![Use-case diagram](https://github.com/tp2020/labrabota10gruppa1-vm/blob/master/use-case.png)
+![Use-case diagram](https://github.com/tp2020/labrabota10gruppa1-vm/blob/master/Docs/use-case.png)
 
 ## Scenarios
 1. User runs app for the first time
